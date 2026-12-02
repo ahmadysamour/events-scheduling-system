@@ -1,0 +1,15 @@
+No syntax errors detected in ./business-logic/EventController.php
+No syntax errors detected in ./business-logic/RegistrationController.php
+No syntax errors detected in ./config/config.example.php
+No syntax errors detected in ./data/Database.php
+No syntax errors detected in ./data/Event.php
+No syntax errors detected in ./data/Registration.php
+No syntax errors detected in ./presentation/EventForm.php
+No syntax errors detected in ./presentation/EventListView.php
+No syntax errors detected in ./presentation/ParticipantListView.php
+No syntax errors detected in ./presentation/RegistrationForm.php
+No syntax errors detected in ./presentation/SeatAvailabilityView.php
+No syntax errors detected in ./presentation/layout.php
+No syntax errors detected in ./public/index.php
+No syntax errors detected in ./setup.php
+No syntax errors detected in ./tests/run.php

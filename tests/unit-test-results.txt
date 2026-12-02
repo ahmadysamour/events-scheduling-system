@@ -1,0 +1,16 @@
+PASS UC-01 create initializes capacity
+PASS UC-01 rejects zero capacity
+PASS UC-06 upcoming event appears
+PASS UC-07/08/09 successful registration consumes one seat
+PASS UC-07 duplicate email rejected
+PASS UC-07 invalid email rejected
+PASS UC-09 failure rolls back registration and seat count
+PASS UC-04 participant list returns correct total
+PASS UC-05 seat statistics consistent
+PASS UC-02 capacity change preserves registrations
+PASS UC-08 fully booked event rejects registration
+PASS UC-02 cannot lower capacity below registrations
+PASS UC-03 cancel retains registration records
+PASS UC-06 canceled event excluded
+PASS UC-08 canceled event rejects registration
+15/15 unit tests passed (in-memory doubles; not MySQL integration tests).
